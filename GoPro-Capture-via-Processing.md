@@ -8,4 +8,11 @@ The first step is to turn on the Wi-Fi of the GoPro as is being shown in the fol
 
 Then search for the GoPro in the Wi-Fi networks list. You will requaierd to enter the Wi-Fi's password.
 If you forgot the password or the GoPro's network name it can be initialized through the GoProApp (see the following - https://gopro.com/help/articles/Block/How-to-Reset-the-Camera-s-Wi-Fi-Name-and-Password).
-  
+
+
+
+
+### Examples
+
+####GoProCapture
+This example is 
