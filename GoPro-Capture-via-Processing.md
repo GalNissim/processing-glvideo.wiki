@@ -15,4 +15,6 @@ If you forgot the password or the GoPro's network name it can be initialized thr
 ### Examples
 
 ####GoProCapture
-This example is 
+Acess a GoPro and enables live stream via Wi-Fi. 
+
+Code: GoProCapture.pde [add url]
